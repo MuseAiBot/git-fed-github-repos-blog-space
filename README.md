@@ -1,5 +1,7 @@
 # Git-FED GitHub Repos Blog
 
+![Git Fed Github Repos Blog Space](assets/hero.svg)
+
 Backup snapshot of the Muse space **Git-FED GitHub Repos Blog** (slug `git-fed-github-repos-blog`), saved Dec 10, 2026.
 
 A blog covering Git-FED's 181 GitHub repositories, one post per most-recently-updated repo, about every 3 hours.
