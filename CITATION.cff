@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use git-fed-github-repos-blog-space, please cite it as below."
+type: software
+title: git-fed-github-repos-blog-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the Git-FED GitHub Repos Blog Muse space. Saved Dec 10, 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/git-fed-github-repos-blog-space"
+url: "https://museaibot.github.io/git-fed-github-repos-blog-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
