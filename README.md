@@ -2,7 +2,6 @@
 
 # Git-FED GitHub Repos Blog
 
-![Git Fed Github Repos Blog Space](assets/hero.svg)
 
 Backup snapshot of the Muse space **Git-FED GitHub Repos Blog** (slug `git-fed-github-repos-blog`), saved Dec 10, 2026.
 
